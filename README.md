@@ -1,16 +1,15 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm GanNovice
 
-<!--
-**GanNovice/GanNovice** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer working mostly in GanNovice.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- go project
+
+<img src="https://streak-stats.demolab.com?user=GanNovice&theme=onedark&hide_border=true" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GanNovice&layout=compact&theme=onedark" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=GanNovice&show_icons=true&hide_title=true&theme=onedark" height="150" />
+
